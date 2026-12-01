@@ -46,3 +46,4 @@ docker exec -it backend bash
 
 А внутри уже можно запустить, например:
 python manage.py showmigrations
+
